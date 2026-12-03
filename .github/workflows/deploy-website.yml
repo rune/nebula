@@ -1,4 +1,4 @@
-# Builds the website and publishes it to GitHub Pages (rune.github.io/nebula/).
+# Builds the website and publishes it to GitHub Pages (nebula.rune.ai).
 # Runs only when started from the Actions tab.
 name: Deploy website
 
